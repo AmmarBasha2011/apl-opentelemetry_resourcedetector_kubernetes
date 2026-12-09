@@ -1,20 +1,20 @@
 {
-  "name": "opentelemetry_resourcedetector_kubernetes",
-  "package": "opentelemetry-resourcedetector-kubernetes",
-  "version": "1.0.0",
-  "title": "مكتبة opentelemetry_resourcedetector_kubernetes — مكتبة opentelemetry_resourcedetector_kubernetes للغة APL للغة APL",
-  "description": "مكتبة opentelemetry_resourcedetector_kubernetes للغة APL. كلمات عربية للغة APL تلف حزمة opentelemetry_resourcedetector_kubernetes.",
-  "entry": "opentelemetry_resourcedetector_kubernetes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opentelemetry-resourcedetector-kubernetes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opentelemetry_resourcedetector_kubernetes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opentelemetry_resourcedetector_kubernetes"
+ "name": "opentelemetry_resourcedetector_kubernetes",
+ "package": "opentelemetry-resourcedetector-kubernetes",
+ "version": "1.0.0",
+ "title": "مكتبة opentelemetry_resourcedetector_kubernetes للغة APL",
+ "description": "مكتبة opentelemetry_resourcedetector_kubernetes للغة APL. كلمات عربية للغة APL تلف حزمة opentelemetry_resourcedetector_kubernetes.",
+ "entry": "opentelemetry_resourcedetector_kubernetes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opentelemetry-resourcedetector-kubernetes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opentelemetry_resourcedetector_kubernetes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opentelemetry_resourcedetector_kubernetes"
 }
